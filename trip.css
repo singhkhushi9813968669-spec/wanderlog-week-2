@@ -1,0 +1,157 @@
+/* ==========================
+   Trip Manager
+========================== */
+
+.trip-manager{
+    padding:70px 10%;
+    background:#eef5ff;
+    text-align:center;
+}
+
+.trip-manager h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:#0b3d91;
+}
+
+#tripForm{
+    width:100%;
+    max-width:700px;
+    margin:0 auto 40px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+#tripForm input,
+#tripForm textarea{
+    width:100%;
+    padding:15px;
+    border:2px solid #0b3d91;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+#tripForm textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+#submitBtn{
+    background:#0b3d91;
+    color:#fff;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+#submitBtn:hover{
+    background:#ff9800;
+}
+
+.trip-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px;
+}
+
+.trip-card{
+    width:320px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.trip-card:hover{
+    transform:translateY(-10px);
+}
+
+.trip-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.trip-content{
+    padding:20px;
+    text-align:left;
+}
+
+.trip-content h3{
+    color:#0b3d91;
+    margin-bottom:10px;
+}
+
+.trip-content p{
+    margin:8px 0;
+}
+
+.trip-actions{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.trip-actions button{
+    width:48%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.edit-btn{
+    background:#28a745;
+}
+
+.edit-btn:hover{
+    background:#218838;
+}
+
+.delete-btn{
+    background:#dc3545;
+}
+
+.delete-btn:hover{
+    background:#c82333;
+}
+
+#emptyState{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+#emptyState h3{
+    color:#0b3d91;
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+    .trip-card{
+        width:90%;
+    }
+
+    .trip-actions{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .trip-actions button{
+        width:100%;
+    }
+
+}
